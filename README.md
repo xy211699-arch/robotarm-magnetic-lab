@@ -44,6 +44,10 @@
 
 **三编码器对比。** RADIOv2.5-B 与 SigLIP2-B 已在同一数据划分上完成验证与测试。分类结果三者同为 35/35。距离测试的最低 MAE 为 DINOv3 的 4.48 mm，最低 RMSE 为 RADIOv2.5-B 的 5.36 mm。[完整对比与图表](experiments/gastric-encoder-comparison-20261123/README.md)
 
+## 胶囊转向后的一秒预测
+
+在 800 条仿真轨迹上比较四帧视觉与磁控动作条件预测。DINO-WM 的下一帧全视野特征余弦最高（0.989891），连续跟踪 GRU 在已观察到转向的 48 个移动窗口中判对 31 个方向。测试集只有 7 次入镜和 11 次出镜，边界预警仍有较多漏报和误报。[数据集、方案、结果与论文图表](experiments/temporal-lesion-forecast-20261201/README.md)
+
 ## 基础入口
 
 在仓库根目录运行文档检查和上下文工具，仅依赖 Python 标准库与 Git。
